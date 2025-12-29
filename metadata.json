@@ -1,0 +1,7 @@
+{
+  "name": "PostCraft AI",
+  "description": "An all-in-one AI-powered social media management platform to create, schedule, and optimize content across all platforms.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
